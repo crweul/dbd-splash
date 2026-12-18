@@ -1,0 +1,104 @@
+# The splash art Make Your Choice offers, newest first.
+# Each image is named after the manifest ID of the game version it came with.
+# A chapter with more than one splash art lists all of them, and they share its name.
+
+- name: "Terrifier"
+  images: [2889859645974915191]
+- name: "Academia"
+  images: [5778074610475775590]
+- name: "Chorus of Sin"
+  images: [4869487477266310410]
+- name: "Sunflesh"
+  images: [75807200943199991]
+- name: "Jason"
+  images: [3108364727219913363]
+- name: "Ruin"
+  images: [7571180190445640662]
+- name: "All-Kill: Comeback"
+  images: [5071786799861372686]
+- name: "Stranger Things Chapter 2"
+  images: [4084805549065803370]
+- name: "Reverence"
+  images: [3513672611215839988]
+- name: "Sinister Grace"
+  images: [1869551313812116299]
+- name: "The Walking Dead"
+  images: [4330862203745429275]
+- name: "Five Nights at Freddy's"
+  images: [6206829912593478896]
+- name: "Steady Pulse"
+  images: [3769639557871833966]
+- name: "Tokyo Ghoul"
+  images: [850388504987724103]
+- name: "Anguish"
+  images: [6227296116131574857]
+- name: "Doomed Course"
+  images: [8598700873932799645]
+- name: "Dominus"
+  images: [8908114315110942642]
+- name: "Castlevania"
+  images: [7598445939711619125]
+- name: "Tomb Raider"
+  images: [2998307887423783947]
+- name: "Dungeons & Dragons"
+  images: [3335277463820210950]
+- name: "Splendor"
+  images: [6923405256928521204]
+- name: "All Things Wicked"
+  images: [9111729076174091192]
+- name: "Alan Wake"
+  images: [204400472890042630]
+- name: "Chucky"
+  images: [7651155726580251300]
+- name: "Commitment"
+  images: [1676582329123126011, 1169817974050373683]
+- name: "Alien"
+  images: [4615585028278987405]
+- name: "Nicolas Cage"
+  images: [7582111538518111844]
+- name: "End Transmission"
+  images: [453294416926012553]
+- name: "Ascension"
+  images: [4224935704318767315]
+- name: "Tools of Torment"
+  images: [3558831906734220454]
+- name: "Betrayal"
+  images: [92402178206342675]
+- name: "Forged in Fog"
+  images: [5230337876451462529]
+- name: "Malevolence"
+  images: [5363646776612868868]
+- name: "Haunted by Daylight"
+  images: [5599411595627191543]
+- name: "Resident Evil: Project W"
+  images: [7270968849312585311]
+- name: "Discordance"
+  images: [271225780949643897]
+- name: "Roots of Dread"
+  images: [9074948820767751708]
+- name: "Devotion"
+  images: [272720374810519679]
+- name: "Sadako Rising"
+  images: [7849730286569863679]
+- name: "Saw"
+  images: [4239619379734756710]
+- name: "Portrait of a Murder"
+  images: [5020917731123047488]
+- name: "Crescendo"
+  images: [6043193947782122581]
+- name: "Hour of the Witch"
+  images: [4193645812764029849]
+- name: "Hellraiser"
+  images: [2663243200482035015]
+- name: "Deliverance"
+  images: [7876446927191636245]
+- name: "Resident Evil"
+  images: [5054153988126924593]
+- name: "Forsaken"
+  images: [1158641345329981607]
+- name: "All-Kill"
+  images: [7402582711994196505]
+- name: "Divergence"
+  images: [4391056432847510087]
+- name: "A Binding of Kin"
+  images: [904717430144691862]
