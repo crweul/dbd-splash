@@ -1,5 +1,7 @@
 # The splash art Make Your Choice offers, newest first.
-# Each image is named after the manifest ID of the game version it came with.
+# Each image is named after the manifest ID of the game version it came with. Chapters from
+# before the game showed splash art are named after their page on deadbydaylight.com: their
+# key art and logo, laid out the way the site's chapter overview shows them.
 # A chapter with more than one splash art lists all of them, and they share its name.
 
 - name: "Terrifier"
@@ -102,3 +104,39 @@
   images: [4391056432847510087]
 - name: "A Binding of Kin"
   images: [904717430144691862]
+- name: "Descend Beyond"
+  images: [descend-beyond]
+- name: "Silent Hill"
+  images: [silent-hill]
+- name: "Chains of Hate"
+  images: [chains-of-hate]
+- name: "Cursed Legacy"
+  images: [cursed-legacy]
+- name: "Stranger Things"
+  images: [stranger-things]
+- name: "Ghost Face"
+  images: [ghost-face]
+- name: "Ash vs. Evil Dead"
+  images: [ash-vs-evil-dead]
+- name: "Demise of the Faithful"
+  images: [demise-of-the-faithful]
+- name: "Darkness Among Us"
+  images: [darkness-among-us]
+- name: "Shattered Bloodline"
+  images: [shattered-bloodline]
+- name: "Curtain Call"
+  images: [curtain-call]
+- name: "Saw"
+  images: [saw]
+- name: "A Nightmare on Elm Street"
+  images: [a-nightmare-on-elm-street]
+- name: "Leatherface"
+  images: [leatherface]
+- name: "A Lullaby for the Dark"
+  images: [a-lullaby-for-the-dark]
+- name: "Spark of Madness"
+  images: [spark-of-madness]
+- name: "Of Flesh and Mud"
+  images: [of-flesh-and-mud]
+- name: "The Last Breath"
+  images: [the-last-breath]
